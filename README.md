@@ -1,0 +1,1 @@
+Reads target paths from a TOML config, checks Docker layer disk inode usage, and atomically writes a minimal ASCII bar chart.
