@@ -1,0 +1,5 @@
+# layer-inode-bar (crow-io-shaper): Work in progress — mostly for my own workflow.
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
